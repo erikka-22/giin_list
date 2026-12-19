@@ -1,0 +1,28 @@
+{
+  "団体コード": "342041",
+  "自治体名": "三原市",
+  "ページURL": "https://hiroshima-opendata.dataeye.jp/datasets/4432",
+  "ファイルURL": "https://hiroshima-opendata.dataeye.jp/resource_download/13581",
+  "ライセンス": "",
+  "sha256": "78a9cb595d393ce7da5247ecf2f6531bca0b06c69f1041a7c29f46ab6b723a14",
+  "取得日時": "2026-12-19T13:51:42+09:00",
+  "行数": 24,
+  "使用した列": [
+    "議席番号",
+    "名前",
+    "ふりがな",
+    "所属会派",
+    "期目"
+  ],
+  "除外した列": [
+    "_id"
+  ],
+  "原本に無い項目": [
+    "政党",
+    "役職",
+    "選挙区"
+  ],
+  "警告": [],
+  "etag": "",
+  "last_modified": "Mon, 30 Mar 2026 02:34:53 GMT"
+}

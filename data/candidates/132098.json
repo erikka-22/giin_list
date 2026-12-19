@@ -1,0 +1,38 @@
+{
+  "団体コード": "132098",
+  "候補": [
+    {
+      "id": "35f63756",
+      "団体コード": "132098",
+      "都道府県": "東京都",
+      "自治体": "町田市",
+      "アダプタ": "ckan",
+      "掲載先": "東京都オープンデータカタログ",
+      "タイトル": "町田市議会議員名簿",
+      "ページURL": "https://catalog.data.metro.tokyo.lg.jp/dataset/t132098d0000000085",
+      "ファイル": [
+        {
+          "url": "https://www.city.machida.tokyo.jp/shisei/opendata/senkyo/giinmeibo.files/giinmeibo.pdf",
+          "name": "第17期町田市議会議員名簿",
+          "format": "pdf"
+        },
+        {
+          "url": "https://www.city.machida.tokyo.jp/shisei/opendata/senkyo/giinmeibo.files/giinmeibo.csv",
+          "name": "第17期町田市議会議員名簿",
+          "format": "csv"
+        }
+      ],
+      "更新日": "2025-12-12",
+      "ライセンス": "クリエイティブ・コモンズ 表示（CC BY）",
+      "スコア": 75,
+      "根拠": [
+        "「議員名簿」等の語",
+        "機械可読ファイルあり",
+        "2年以内に更新"
+      ],
+      "状態": "承認",
+      "発見日": "2026-12-19",
+      "メモ": ""
+    }
+  ]
+}

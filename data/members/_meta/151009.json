@@ -1,0 +1,32 @@
+{
+  "団体コード": "151009",
+  "自治体名": "新潟市",
+  "ページURL": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gikai/od-giinmeibo.html",
+  "ファイルURL": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gikai/od-giinmeibo.files/od-20261027assembly_list.csv",
+  "ライセンス": "",
+  "sha256": "c2ed86c557f2f4c1097e095b4a4d5a7b7fab2e8d5dc4a52e03e2ac4b6066e8f2",
+  "取得日時": "2026-12-19T13:51:34+09:00",
+  "行数": 50,
+  "使用した列": [
+    "会派",
+    "氏名",
+    "選出区"
+  ],
+  "除外した列": [
+    "郵便番号",
+    "住所",
+    "自宅電話番号",
+    "事務所電話番号",
+    "ファクス番号"
+  ],
+  "原本に無い項目": [
+    "議席番号",
+    "氏名よみ",
+    "政党",
+    "役職",
+    "当選回数"
+  ],
+  "警告": [],
+  "etag": "",
+  "last_modified": "Wed, 28 Oct 2026 02:14:55 GMT"
+}

@@ -1,0 +1,56 @@
+# デジタル庁「オープンデータに取り組む地方公共団体の一覧」
+# 更新版が出たら URL を差し替えて `giin sync-lg-list` を実行する
+lg_list_url = "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2b1128e2-c699-4aa0-9206-37169a6697c8/3d2142af/20260630_resources_opendata_lg_list_02.csv"
+
+[http]
+# 個人や組織を特定しない汎用名
+user_agent = "Mozilla/5.0 (compatible; giin-collector/0.1)"
+timeout_seconds = 30
+# 同一ホストへのリクエスト間隔（秒）
+min_interval_seconds = 1.0
+respect_robots_txt = true
+
+# ---- 名簿の候補探し（giin discover）----
+# CKAN の package_search API が使えるカタログ。組織名の団体コードで自治体を特定する
+[[discover.ckan]]
+name = "BODIK ODCS"
+base_url = "https://data.bodik.jp"
+
+[[discover.ckan]]
+name = "東京都オープンデータカタログ"
+base_url = "https://catalog.data.metro.tokyo.lg.jp"
+pref = "東京都"
+
+# dataeye 系（/datasets?keyword=）
+[[discover.dataeye]]
+name = "埼玉県オープンデータポータル"
+base_url = "https://opendata.pref.saitama.lg.jp"
+pref = "埼玉県"
+
+[[discover.dataeye]]
+name = "宮城県オープンデータ（dataeye）"
+base_url = "https://miyagi.dataeye.jp"
+pref = "宮城県"
+
+[[discover.dataeye]]
+name = "広島県オープンデータ（dataeye）"
+base_url = "https://hiroshima-opendata.dataeye.jp"
+pref = "広島県"
+
+[[discover.dataeye]]
+name = "岩手県オープンデータ（dataeye）"
+base_url = "https://iwate.dataeye.jp"
+pref = "岩手県"
+
+# SHIRASAGI 系（/dataset/search/?s[keyword]=）。北海道 harp は Crawl-delay: 60
+# 静岡県は robots.txt が /dataset/search/ を禁止しているため登録しない
+[[discover.shirasagi]]
+name = "北海道オープンデータポータル"
+base_url = "https://www.harp.lg.jp/opendata"
+pref = "北海道"
+
+[discover.html]
+# 1自治体あたりの巡回ページ数の上限
+max_pages = 20
+# このホストを起点URLに持つ自治体が多い = 共同カタログ。自前サイト巡回の対象外にする
+shared_host_threshold = 3

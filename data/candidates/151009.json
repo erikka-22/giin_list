@@ -1,0 +1,33 @@
+{
+  "団体コード": "151009",
+  "候補": [
+    {
+      "id": "63187f24",
+      "団体コード": "151009",
+      "都道府県": "新潟県",
+      "自治体": "新潟市",
+      "アダプタ": "html",
+      "掲載先": "新潟市ホームページ",
+      "タイトル": "議員名簿 新潟市",
+      "ページURL": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gikai/od-giinmeibo.html",
+      "ファイル": [
+        {
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gikai/od-giinmeibo.files/od-20261027assembly_list.csv",
+          "name": "議員名簿（CSV：5KB）",
+          "format": "csv"
+        }
+      ],
+      "更新日": "",
+      "ライセンス": "",
+      "スコア": 65,
+      "根拠": [
+        "「議員名簿」等の語",
+        "機械可読ファイルあり",
+        "20ページ巡回"
+      ],
+      "状態": "未確認",
+      "発見日": "2026-12-19",
+      "メモ": ""
+    }
+  ]
+}
